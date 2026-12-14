@@ -1,0 +1,3726 @@
+{
+  "store": "광주운천역점",
+  "updatedAt": "2026-12-14",
+  "periods": {
+    "mtd": {
+      "label": "1일 ~ 현재",
+      "range": "26-12-01 ~ 26-12-14",
+      "items": [
+        {
+          "code": "103",
+          "name": "연어",
+          "spec": "PAC",
+          "estUsage": 351.7,
+          "actualOrder": 352.2,
+          "orderCost": 11306854,
+          "cookingRate": 100.15
+        },
+        {
+          "code": "T10007-10",
+          "name": "우둔(세절)",
+          "spec": "1KG",
+          "estUsage": 365.3,
+          "actualOrder": 347.3,
+          "orderCost": 11286925,
+          "cookingRate": 95.08
+        },
+        {
+          "code": "300",
+          "name": "방어",
+          "spec": "1KG",
+          "estUsage": 14.8,
+          "actualOrder": 23.2,
+          "orderCost": 1853600,
+          "cookingRate": 156.79
+        },
+        {
+          "code": "CC410898",
+          "name": "육회육장소스",
+          "spec": "1.5KG",
+          "estUsage": 35.6,
+          "actualOrder": 25,
+          "orderCost": 924000,
+          "cookingRate": 70.13
+        },
+        {
+          "code": "CC313262",
+          "name": "치킨가라아게",
+          "spec": "1KG",
+          "estUsage": 73.2,
+          "actualOrder": 85,
+          "orderCost": 916300,
+          "cookingRate": 116.15
+        },
+        {
+          "code": "CC112077",
+          "name": "육회시즈닝",
+          "spec": "250G",
+          "estUsage": 40.3,
+          "actualOrder": 29,
+          "orderCost": 781550,
+          "cookingRate": 72.02
+        },
+        {
+          "code": "CC112625",
+          "name": "락교",
+          "spec": "3KG",
+          "estUsage": 25.2,
+          "actualOrder": 62,
+          "orderCost": 736560,
+          "cookingRate": 246.47
+        },
+        {
+          "code": "CC313070",
+          "name": "한우모츠나베",
+          "spec": "1EA",
+          "estUsage": 48,
+          "actualOrder": 62,
+          "orderCost": 600160,
+          "cookingRate": 129.17
+        },
+        {
+          "code": "CC411450",
+          "name": "도삭면 소스",
+          "spec": "300G",
+          "estUsage": 67,
+          "actualOrder": 100,
+          "orderCost": 450453,
+          "cookingRate": 149.25
+        },
+        {
+          "code": "CC410896",
+          "name": "연어화이트소스",
+          "spec": "1.5KG",
+          "estUsage": 26.8,
+          "actualOrder": 13,
+          "orderCost": 441870,
+          "cookingRate": 48.52
+        },
+        {
+          "code": "CC411449",
+          "name": "통연어 소스",
+          "spec": "1KG",
+          "estUsage": 13.6,
+          "actualOrder": 10,
+          "orderCost": 435600,
+          "cookingRate": 73.69
+        },
+        {
+          "code": "CC313074",
+          "name": "한우곱도리탕",
+          "spec": "1EA",
+          "estUsage": 31,
+          "actualOrder": 47,
+          "orderCost": 423009,
+          "cookingRate": 151.61
+        },
+        {
+          "code": "CC410895",
+          "name": "육회청소스",
+          "spec": "500G",
+          "estUsage": 23.7,
+          "actualOrder": 23,
+          "orderCost": 412390,
+          "cookingRate": 96.87
+        },
+        {
+          "code": "CC313072",
+          "name": "김치어묵우동",
+          "spec": "1EA",
+          "estUsage": 71,
+          "actualOrder": 81,
+          "orderCost": 399347,
+          "cookingRate": 114.08
+        },
+        {
+          "code": "CC313259",
+          "name": "메로구이",
+          "spec": "200G",
+          "estUsage": 45,
+          "actualOrder": 56,
+          "orderCost": 399000,
+          "cookingRate": 124.44
+        },
+        {
+          "code": "CC112247",
+          "name": "김",
+          "spec": "480EA",
+          "estUsage": 4.4,
+          "actualOrder": 7,
+          "orderCost": 389620,
+          "cookingRate": 157.52
+        },
+        {
+          "code": "CC313083",
+          "name": "모듬알탕",
+          "spec": "1EA",
+          "estUsage": 57,
+          "actualOrder": 56,
+          "orderCost": 380800,
+          "cookingRate": 98.25
+        },
+        {
+          "code": "CC410892",
+          "name": "명란크림소스",
+          "spec": "1KG",
+          "estUsage": 10.7,
+          "actualOrder": 13,
+          "orderCost": 370500,
+          "cookingRate": 121.5
+        },
+        {
+          "code": "CC314934",
+          "name": "깐흰다리새우",
+          "spec": "17EA",
+          "estUsage": 7.4,
+          "actualOrder": 18,
+          "orderCost": 306000,
+          "cookingRate": 244.8
+        },
+        {
+          "code": "CC313084",
+          "name": "채끝큐브스테이크",
+          "spec": "1KG",
+          "estUsage": 6.4,
+          "actualOrder": 8,
+          "orderCost": 297201,
+          "cookingRate": 125
+        },
+        {
+          "code": "CC313202",
+          "name": "미니 와사비",
+          "spec": "200EA",
+          "estUsage": 13,
+          "actualOrder": 23,
+          "orderCost": 290322,
+          "cookingRate": 176.31
+        },
+        {
+          "code": "CC313937",
+          "name": "닭껍질튀김2",
+          "spec": "600G",
+          "estUsage": 40.5,
+          "actualOrder": 56,
+          "orderCost": 284592,
+          "cookingRate": 138.27
+        },
+        {
+          "code": "CC411783",
+          "name": "들기름소스",
+          "spec": "1KG",
+          "estUsage": 13.7,
+          "actualOrder": 11,
+          "orderCost": 279510,
+          "cookingRate": 80.59
+        },
+        {
+          "code": "CC313085",
+          "name": "김치전반죽",
+          "spec": "1EA",
+          "estUsage": 58,
+          "actualOrder": 80,
+          "orderCost": 246400,
+          "cookingRate": 137.93
+        },
+        {
+          "code": "CC314932",
+          "name": "단새우",
+          "spec": "20EA",
+          "estUsage": 25.4,
+          "actualOrder": 30,
+          "orderCost": 210000,
+          "cookingRate": 118.11
+        },
+        {
+          "code": "CC420064",
+          "name": "무순",
+          "spec": "170G",
+          "estUsage": 210.1,
+          "actualOrder": 154,
+          "orderCost": 195580,
+          "cookingRate": 73.29
+        },
+        {
+          "code": "CC420950",
+          "name": "모듬새싹채소",
+          "spec": "500G",
+          "estUsage": 25.8,
+          "actualOrder": 30,
+          "orderCost": 189900,
+          "cookingRate": 116.23
+        },
+        {
+          "code": "CC313076",
+          "name": "먹태채",
+          "spec": "450G",
+          "estUsage": 5.4,
+          "actualOrder": 7,
+          "orderCost": 168000,
+          "cookingRate": 129.63
+        },
+        {
+          "code": "CC314933",
+          "name": "닭연골",
+          "spec": "1EA",
+          "estUsage": 32,
+          "actualOrder": 39,
+          "orderCost": 163020,
+          "cookingRate": 121.88
+        },
+        {
+          "code": "CC313078",
+          "name": "오징어가라아게",
+          "spec": "1KG",
+          "estUsage": 7.8,
+          "actualOrder": 10,
+          "orderCost": 145200,
+          "cookingRate": 128.21
+        },
+        {
+          "code": "CC410897",
+          "name": "육회유자소스",
+          "spec": "1.5KG",
+          "estUsage": 11.3,
+          "actualOrder": 4,
+          "orderCost": 143880,
+          "cookingRate": 35.3
+        },
+        {
+          "code": "CC313077",
+          "name": "오뎅탕",
+          "spec": "1EA",
+          "estUsage": 40,
+          "actualOrder": 24,
+          "orderCost": 134640,
+          "cookingRate": 60
+        },
+        {
+          "code": "CC112107",
+          "name": "덮밥용기뚜껑(배)",
+          "spec": "50EA",
+          "estUsage": 35.7,
+          "actualOrder": 28,
+          "orderCost": 128898,
+          "cookingRate": 78.48
+        },
+        {
+          "code": "CC313258",
+          "name": "물회육수",
+          "spec": "1EA",
+          "estUsage": 68,
+          "actualOrder": 73,
+          "orderCost": 122859,
+          "cookingRate": 107.35
+        },
+        {
+          "code": "CC112106",
+          "name": "덮밥용기(배)",
+          "spec": "50EA",
+          "estUsage": 35.7,
+          "actualOrder": 20,
+          "orderCost": 122671,
+          "cookingRate": 56.05
+        },
+        {
+          "code": "CC321737",
+          "name": "냉동자숙풋콩",
+          "spec": "900G",
+          "estUsage": 0,
+          "actualOrder": 30,
+          "orderCost": 119988,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112114",
+          "name": "초생강",
+          "spec": "1.3KG",
+          "estUsage": 33.6,
+          "actualOrder": 55,
+          "orderCost": 116160,
+          "cookingRate": 163.73
+        },
+        {
+          "code": "CC313127",
+          "name": "자숙칵테일새우살",
+          "spec": "500G",
+          "estUsage": 10.9,
+          "actualOrder": 10,
+          "orderCost": 112530,
+          "cookingRate": 91.91
+        },
+        {
+          "code": "CC314655",
+          "name": "망고향아이스",
+          "spec": "1EA",
+          "estUsage": 31,
+          "actualOrder": 31,
+          "orderCost": 105403,
+          "cookingRate": 100
+        },
+        {
+          "code": "CC112034",
+          "name": "일회용봉투(배)",
+          "spec": "1000EA",
+          "estUsage": 2.7,
+          "actualOrder": 2,
+          "orderCost": 104060,
+          "cookingRate": 72.89
+        },
+        {
+          "code": "CC313075",
+          "name": "파인애플아이스",
+          "spec": "1EA",
+          "estUsage": 30,
+          "actualOrder": 38,
+          "orderCost": 100700,
+          "cookingRate": 126.67
+        },
+        {
+          "code": "CC420979",
+          "name": "표고버섯",
+          "spec": "1KG",
+          "estUsage": 23.2,
+          "actualOrder": 9,
+          "orderCost": 100620,
+          "cookingRate": 38.83
+        },
+        {
+          "code": "CC313365",
+          "name": "요거트샤베트",
+          "spec": "180G",
+          "estUsage": 31,
+          "actualOrder": 29,
+          "orderCost": 99528,
+          "cookingRate": 93.55
+        },
+        {
+          "code": "CC122358",
+          "name": "유자시럽",
+          "spec": "1L",
+          "estUsage": 1.2,
+          "actualOrder": 4,
+          "orderCost": 92532,
+          "cookingRate": 333.33
+        },
+        {
+          "code": "CC112103",
+          "name": "소스용기(배)",
+          "spec": "2000EA",
+          "estUsage": 4.4,
+          "actualOrder": 2,
+          "orderCost": 89156,
+          "cookingRate": 45.9
+        },
+        {
+          "code": "CC112177",
+          "name": "미니 사시미간장",
+          "spec": "160EA",
+          "estUsage": 10,
+          "actualOrder": 15,
+          "orderCost": 83259,
+          "cookingRate": 149.35
+        },
+        {
+          "code": "CC314204",
+          "name": "도삭면",
+          "spec": "1EA",
+          "estUsage": 86,
+          "actualOrder": 107,
+          "orderCost": 74387,
+          "cookingRate": 124.42
+        },
+        {
+          "code": "CC411802",
+          "name": "특제막장소스",
+          "spec": "1KG",
+          "estUsage": 1.5,
+          "actualOrder": 3,
+          "orderCost": 73920,
+          "cookingRate": 194.81
+        },
+        {
+          "code": "CC314158",
+          "name": "소시지",
+          "spec": "1KG",
+          "estUsage": 4.1,
+          "actualOrder": 8,
+          "orderCost": 71808,
+          "cookingRate": 193.24
+        },
+        {
+          "code": "CC313165",
+          "name": "전지베이컨",
+          "spec": "1KG",
+          "estUsage": 2.5,
+          "actualOrder": 5,
+          "orderCost": 67650,
+          "cookingRate": 202.02
+        },
+        {
+          "code": "CC112104",
+          "name": "종이튀김용기(배)",
+          "spec": "100EA",
+          "estUsage": 3.9,
+          "actualOrder": 8,
+          "orderCost": 67056,
+          "cookingRate": 204.08
+        },
+        {
+          "code": "CC314654",
+          "name": "수박아이스",
+          "spec": "1EA",
+          "estUsage": 19,
+          "actualOrder": 19,
+          "orderCost": 64705,
+          "cookingRate": 100
+        },
+        {
+          "code": "CC122352",
+          "name": "석류시럽",
+          "spec": "700ML",
+          "estUsage": 1.1,
+          "actualOrder": 4,
+          "orderCost": 62216,
+          "cookingRate": 368.42
+        },
+        {
+          "code": "CC313453",
+          "name": "새우볼",
+          "spec": "600G",
+          "estUsage": 4.6,
+          "actualOrder": 5,
+          "orderCost": 58300,
+          "cookingRate": 108.7
+        },
+        {
+          "code": "CC112926",
+          "name": "탕용기",
+          "spec": "50EA",
+          "estUsage": 0.8,
+          "actualOrder": 4,
+          "orderCost": 39600,
+          "cookingRate": 500
+        },
+        {
+          "code": "CC313079",
+          "name": "우유소스튀김",
+          "spec": "1KG",
+          "estUsage": 3.2,
+          "actualOrder": 3,
+          "orderCost": 36630,
+          "cookingRate": 93.17
+        },
+        {
+          "code": "CC411435",
+          "name": "넓적 분모자",
+          "spec": "300G",
+          "estUsage": 24.6,
+          "actualOrder": 32,
+          "orderCost": 36010,
+          "cookingRate": 130.25
+        },
+        {
+          "code": "CC314931",
+          "name": "감자프리터",
+          "spec": "240G",
+          "estUsage": 10.7,
+          "actualOrder": 8,
+          "orderCost": 35200,
+          "cookingRate": 75
+        },
+        {
+          "code": "CC313071",
+          "name": "겉절이양념",
+          "spec": "1KG",
+          "estUsage": 0.7,
+          "actualOrder": 1,
+          "orderCost": 35200,
+          "cookingRate": 138.12
+        },
+        {
+          "code": "CC122359",
+          "name": "얼그레이시럽",
+          "spec": "1L",
+          "estUsage": 1.7,
+          "actualOrder": 2,
+          "orderCost": 33638,
+          "cookingRate": 116.28
+        },
+        {
+          "code": "CC122180",
+          "name": "김밥용 김",
+          "spec": "100EA",
+          "estUsage": 0.6,
+          "actualOrder": 2,
+          "orderCost": 32960,
+          "cookingRate": 350.88
+        },
+        {
+          "code": "CC112101",
+          "name": "찬용기(배)",
+          "spec": "100EA",
+          "estUsage": 14.1,
+          "actualOrder": 5,
+          "orderCost": 32285,
+          "cookingRate": 35.39
+        },
+        {
+          "code": "CC122353",
+          "name": "유니랩",
+          "spec": "1EA",
+          "estUsage": 0,
+          "actualOrder": 1,
+          "orderCost": 30602,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC113323",
+          "name": "스파게티면",
+          "spec": "500G",
+          "estUsage": 21.6,
+          "actualOrder": 15,
+          "orderCost": 30250,
+          "cookingRate": 69.57
+        },
+        {
+          "code": "CC112246",
+          "name": "가쓰오부시",
+          "spec": "500G",
+          "estUsage": 1.3,
+          "actualOrder": 2,
+          "orderCost": 26680,
+          "cookingRate": 158.73
+        },
+        {
+          "code": "CC410890",
+          "name": "요거트샐러드소스",
+          "spec": "1KG",
+          "estUsage": 17.3,
+          "actualOrder": 3,
+          "orderCost": 26532,
+          "cookingRate": 17.3
+        },
+        {
+          "code": "CC112927",
+          "name": "탕용기 뚜껑",
+          "spec": "50EA",
+          "estUsage": 0.8,
+          "actualOrder": 4,
+          "orderCost": 25080,
+          "cookingRate": 500
+        },
+        {
+          "code": "CC410889",
+          "name": "타다키소스",
+          "spec": "2KG",
+          "estUsage": 9.4,
+          "actualOrder": 1,
+          "orderCost": 24200,
+          "cookingRate": 10.6
+        },
+        {
+          "code": "CC322358",
+          "name": "민찌육",
+          "spec": "450G",
+          "estUsage": 7.6,
+          "actualOrder": 5,
+          "orderCost": 22000,
+          "cookingRate": 65.41
+        },
+        {
+          "code": "CC120253",
+          "name": "가쓰오후리가케",
+          "spec": "500G",
+          "estUsage": 21.6,
+          "actualOrder": 3,
+          "orderCost": 20889,
+          "cookingRate": 13.92
+        },
+        {
+          "code": "CC411373",
+          "name": "특제장어소스",
+          "spec": "2KG",
+          "estUsage": 1.7,
+          "actualOrder": 1,
+          "orderCost": 19822,
+          "cookingRate": 59.7
+        },
+        {
+          "code": "CC314159",
+          "name": "사각꼬지",
+          "spec": "20EA",
+          "estUsage": 9.8,
+          "actualOrder": 3,
+          "orderCost": 19800,
+          "cookingRate": 30.61
+        },
+        {
+          "code": "CC122346",
+          "name": "블루레몬시럽",
+          "spec": "1L",
+          "estUsage": 0.6,
+          "actualOrder": 1,
+          "orderCost": 19217,
+          "cookingRate": 166.67
+        },
+        {
+          "code": "CC315003",
+          "name": "차돌사시미",
+          "spec": "200G",
+          "estUsage": 25.8,
+          "actualOrder": 1,
+          "orderCost": 19000,
+          "cookingRate": 3.88
+        },
+        {
+          "code": "CC410893",
+          "name": "모찌리도후",
+          "spec": "6EA",
+          "estUsage": 6,
+          "actualOrder": 1,
+          "orderCost": 18348,
+          "cookingRate": 16.67
+        },
+        {
+          "code": "CC121376",
+          "name": "사시미간장",
+          "spec": "1L",
+          "estUsage": 7.2,
+          "actualOrder": 2,
+          "orderCost": 18018,
+          "cookingRate": 27.61
+        },
+        {
+          "code": "CC321652",
+          "name": "백명란젓",
+          "spec": "500G",
+          "estUsage": 1.5,
+          "actualOrder": 1,
+          "orderCost": 17655,
+          "cookingRate": 67.57
+        },
+        {
+          "code": "CC112099",
+          "name": "도시락용기(배)",
+          "spec": "75EA",
+          "estUsage": 13.5,
+          "actualOrder": 1,
+          "orderCost": 17051,
+          "cookingRate": 7.4
+        },
+        {
+          "code": "CC411141",
+          "name": "백김치",
+          "spec": "10KG",
+          "estUsage": 0.1,
+          "actualOrder": 1,
+          "orderCost": 17000,
+          "cookingRate": 938.97
+        },
+        {
+          "code": "CC122901",
+          "name": "스위트콘",
+          "spec": "410G",
+          "estUsage": 6.2,
+          "actualOrder": 14,
+          "orderCost": 16324,
+          "cookingRate": 225.98
+        },
+        {
+          "code": "CC112102",
+          "name": "찬용기뚜껑(배)",
+          "spec": "100EA",
+          "estUsage": 14.1,
+          "actualOrder": 4,
+          "orderCost": 16016,
+          "cookingRate": 28.31
+        },
+        {
+          "code": "CC113370",
+          "name": "치즈시즈닝",
+          "spec": "500G",
+          "estUsage": 0.3,
+          "actualOrder": 1,
+          "orderCost": 14190,
+          "cookingRate": 312.5
+        },
+        {
+          "code": "CC120677",
+          "name": "초고추장",
+          "spec": "1KG",
+          "estUsage": 0,
+          "actualOrder": 3,
+          "orderCost": 13992,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112245",
+          "name": "김가루",
+          "spec": "1KG",
+          "estUsage": 2.9,
+          "actualOrder": 0.5,
+          "orderCost": 13134,
+          "cookingRate": 17.52
+        },
+        {
+          "code": "CC313067",
+          "name": "겉절이액상소스",
+          "spec": "1KG",
+          "estUsage": 0.7,
+          "actualOrder": 1,
+          "orderCost": 12100,
+          "cookingRate": 138.12
+        },
+        {
+          "code": "CC122902",
+          "name": "블랙 올리브",
+          "spec": "405G",
+          "estUsage": 3,
+          "actualOrder": 4,
+          "orderCost": 11132,
+          "cookingRate": 133.88
+        },
+        {
+          "code": "CC420948",
+          "name": "갈릭샤워크림소스",
+          "spec": "1KG",
+          "estUsage": 4.1,
+          "actualOrder": 1,
+          "orderCost": 11000,
+          "cookingRate": 24.51
+        },
+        {
+          "code": "CC410899",
+          "name": "모찌리도후소스",
+          "spec": "1KG",
+          "estUsage": 0.7,
+          "actualOrder": 1,
+          "orderCost": 11000,
+          "cookingRate": 152.67
+        },
+        {
+          "code": "CC112100",
+          "name": "도시락용기뚜껑(배)",
+          "spec": "75EA",
+          "estUsage": 13.5,
+          "actualOrder": 1,
+          "orderCost": 10478,
+          "cookingRate": 7.4
+        },
+        {
+          "code": "CC420982",
+          "name": "쿠킹크림",
+          "spec": "1L",
+          "estUsage": 7.4,
+          "actualOrder": 2,
+          "orderCost": 9856,
+          "cookingRate": 27.03
+        },
+        {
+          "code": "CC122718",
+          "name": "알밥단무지",
+          "spec": "1KG",
+          "estUsage": 1.1,
+          "actualOrder": 3,
+          "orderCost": 9603,
+          "cookingRate": 263.16
+        },
+        {
+          "code": "CC122381",
+          "name": "위생장갑",
+          "spec": "50EA",
+          "estUsage": 4.9,
+          "actualOrder": 9,
+          "orderCost": 9089,
+          "cookingRate": 183.67
+        },
+        {
+          "code": "CC122380",
+          "name": "박판지",
+          "spec": "10EA",
+          "estUsage": 42.9,
+          "actualOrder": 2,
+          "orderCost": 8272,
+          "cookingRate": 4.66
+        },
+        {
+          "code": "CC113356",
+          "name": "메밀면",
+          "spec": "1KG",
+          "estUsage": 27.3,
+          "actualOrder": 1,
+          "orderCost": 6600,
+          "cookingRate": 3.66
+        },
+        {
+          "code": "CC313260",
+          "name": "타코야끼",
+          "spec": "1KG",
+          "estUsage": 19.2,
+          "actualOrder": 1,
+          "orderCost": 5544,
+          "cookingRate": 5.2
+        },
+        {
+          "code": "CC112623",
+          "name": "스시초",
+          "spec": "1.8L",
+          "estUsage": 2.2,
+          "actualOrder": 1,
+          "orderCost": 5500,
+          "cookingRate": 45.06
+        },
+        {
+          "code": "CC313261",
+          "name": "냉동 야채 믹스",
+          "spec": "1KG",
+          "estUsage": 2.6,
+          "actualOrder": 1,
+          "orderCost": 4158,
+          "cookingRate": 39.06
+        },
+        {
+          "code": "CC120163",
+          "name": "파슬리 후레이크",
+          "spec": "70G",
+          "estUsage": 6.5,
+          "actualOrder": 1,
+          "orderCost": 4120,
+          "cookingRate": 15.28
+        },
+        {
+          "code": "CC420952",
+          "name": "무우",
+          "spec": "1.5KG",
+          "estUsage": 5.1,
+          "actualOrder": 2,
+          "orderCost": 3920,
+          "cookingRate": 39.41
+        },
+        {
+          "code": "CC420113",
+          "name": "애플민트",
+          "spec": "10G",
+          "estUsage": 27.1,
+          "actualOrder": 3,
+          "orderCost": 3870,
+          "cookingRate": 11.07
+        },
+        {
+          "code": "CC420954",
+          "name": "콩나물",
+          "spec": "1KG",
+          "estUsage": 4.2,
+          "actualOrder": 2,
+          "orderCost": 2760,
+          "cookingRate": 47.62
+        },
+        {
+          "code": "CC122382",
+          "name": "면장갑",
+          "spec": "10EA",
+          "estUsage": 0,
+          "actualOrder": 1,
+          "orderCost": 2343,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420115",
+          "name": "깻잎",
+          "spec": "20G",
+          "estUsage": 97.3,
+          "actualOrder": 4,
+          "orderCost": 2240,
+          "cookingRate": 4.11
+        },
+        {
+          "code": "CC420390",
+          "name": "팽이버섯",
+          "spec": "150G",
+          "estUsage": 32.9,
+          "actualOrder": 4,
+          "orderCost": 1880,
+          "cookingRate": 12.15
+        },
+        {
+          "code": "CC122360",
+          "name": "밀가루",
+          "spec": "1KG",
+          "estUsage": 0.7,
+          "actualOrder": 1,
+          "orderCost": 1850,
+          "cookingRate": 141.84
+        },
+        {
+          "code": "CC120077",
+          "name": "검정깨",
+          "spec": "1KG",
+          "estUsage": 2.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313081",
+          "name": "냉동게맛살튀김",
+          "spec": "700G",
+          "estUsage": 10.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420618",
+          "name": "계란",
+          "spec": "30EA",
+          "estUsage": 76.9,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122350",
+          "name": "동모노다시",
+          "spec": "1.8L",
+          "estUsage": 3.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC121439",
+          "name": "된장",
+          "spec": "3KG",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420055",
+          "name": "레몬",
+          "spec": "360G",
+          "estUsage": 31.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120274",
+          "name": "마요네즈",
+          "spec": "3.2KG",
+          "estUsage": 1.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122384",
+          "name": "맛소금",
+          "spec": "1KG",
+          "estUsage": 6.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313082",
+          "name": "냉동멘보샤",
+          "spec": "400G",
+          "estUsage": 7.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122341",
+          "name": "미림",
+          "spec": "1.8L",
+          "estUsage": 1.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120284",
+          "name": "미원",
+          "spec": "1KG",
+          "estUsage": 3.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122023",
+          "name": "배",
+          "spec": "600G",
+          "estUsage": 40,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420955",
+          "name": "버터",
+          "spec": "450G",
+          "estUsage": 5.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC110178",
+          "name": "건고추",
+          "spec": "1KG",
+          "estUsage": 2.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321648",
+          "name": "날치알블랙",
+          "spec": "800G",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC121692",
+          "name": "하얀설탕",
+          "spec": "3KG",
+          "estUsage": 1.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420953",
+          "name": "소국화",
+          "spec": "10EA",
+          "estUsage": 6.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC111267",
+          "name": "쌀",
+          "spec": "20KG",
+          "estUsage": 8.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420951",
+          "name": "쑥갓",
+          "spec": "1KG",
+          "estUsage": 10.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420074",
+          "name": "양상추",
+          "spec": "500G",
+          "estUsage": 92,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420182",
+          "name": "피양파",
+          "spec": "1KG",
+          "estUsage": 127,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420978",
+          "name": "영양부추",
+          "spec": "200G",
+          "estUsage": 13.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122343",
+          "name": "오뎅다시",
+          "spec": "2.04KG",
+          "estUsage": 10.7,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "1000699065",
+          "name": "오리엔탈",
+          "spec": "PAC",
+          "estUsage": 1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321641",
+          "name": "와사비",
+          "spec": "700G",
+          "estUsage": 19.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313066",
+          "name": "냉동자숙피바지락",
+          "spec": "500G",
+          "estUsage": 154,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321647",
+          "name": "날치알레드",
+          "spec": "900G",
+          "estUsage": 37.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120156",
+          "name": "적채",
+          "spec": "1KG",
+          "estUsage": 8.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112079",
+          "name": "참기름",
+          "spec": "18L",
+          "estUsage": 1.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120288",
+          "name": "참깨",
+          "spec": "1KG",
+          "estUsage": 3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122379",
+          "name": "참치액",
+          "spec": "2.1KG",
+          "estUsage": 1.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420079",
+          "name": "치커리",
+          "spec": "500G",
+          "estUsage": 12.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122344",
+          "name": "스위트칠리소스",
+          "spec": "2.1KG",
+          "estUsage": 10.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112108",
+          "name": "토닉워터",
+          "spec": "1.2L",
+          "estUsage": 29.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120491",
+          "name": "튀긴마늘 슬라이스",
+          "spec": "500G",
+          "estUsage": 5.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420610",
+          "name": "홍고추",
+          "spec": "500G",
+          "estUsage": 2.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "1000623038",
+          "name": "흑임자",
+          "spec": "PAC",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122345",
+          "name": "자몽시럽",
+          "spec": "1L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "1000151984",
+          "name": "키위맛시럽",
+          "spec": "EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122362",
+          "name": "소면",
+          "spec": "900G",
+          "estUsage": 2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC410900",
+          "name": "특제비빔장소스",
+          "spec": "1KG",
+          "estUsage": 1.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321640",
+          "name": "곶감",
+          "spec": "5EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313099",
+          "name": "하몽슬라이스",
+          "spec": "1EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321643",
+          "name": "눈꽃치즈",
+          "spec": "1KG",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "26",
+          "name": "오케다시나가타야",
+          "spec": "EA",
+          "estUsage": 6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112078",
+          "name": "꿀호두정과",
+          "spec": "1KG",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122357",
+          "name": "우동면(냉장/본고장)",
+          "spec": "1EA",
+          "estUsage": 12,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122363",
+          "name": "초코시럽",
+          "spec": "585G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122365",
+          "name": "레몬시럽",
+          "spec": "1L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122364",
+          "name": "패션후르츠시럽",
+          "spec": "1L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313097",
+          "name": "장어초벌구이",
+          "spec": "125G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC410891",
+          "name": "매실방울토마토절임",
+          "spec": "1KG",
+          "estUsage": 1.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313555",
+          "name": "딱새우",
+          "spec": "150G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321649",
+          "name": "감태",
+          "spec": "40G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "1000734193",
+          "name": "해동지",
+          "spec": "1200EA",
+          "estUsage": 1.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC320053",
+          "name": "유부 슬라이스",
+          "spec": "500G",
+          "estUsage": 16.9,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122368",
+          "name": "홀그레인 머스타드",
+          "spec": "820G",
+          "estUsage": 0.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122388",
+          "name": "오징어강정소스",
+          "spec": "2.2KG",
+          "estUsage": 0.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112111",
+          "name": "기오일스프레이",
+          "spec": "147G",
+          "estUsage": 1.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313073",
+          "name": "파닭전",
+          "spec": "2EA",
+          "estUsage": 3.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321651",
+          "name": "바닐라아이스크림",
+          "spec": "5L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112105",
+          "name": "일회용숟가락(배)",
+          "spec": "100EA",
+          "estUsage": 34.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112037",
+          "name": "일회용젓가락(배)",
+          "spec": "3000EA",
+          "estUsage": 1.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112035",
+          "name": "물티슈",
+          "spec": "1000EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112080",
+          "name": "헛개수",
+          "spec": "18EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112036",
+          "name": "칵테일 냅킨",
+          "spec": "10000EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122342",
+          "name": "니트릴장갑L",
+          "spec": "100EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122347",
+          "name": "니트릴장갑M",
+          "spec": "100EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122385",
+          "name": "비닐팩",
+          "spec": "300EA",
+          "estUsage": 1.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122383",
+          "name": "위생롤백",
+          "spec": "500EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122354",
+          "name": "일식용 위생모",
+          "spec": "20EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122349",
+          "name": "주방세제",
+          "spec": "1EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122336",
+          "name": "사이다",
+          "spec": "24EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122348",
+          "name": "코카콜라제로",
+          "spec": "24EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122338",
+          "name": "코카콜라캔",
+          "spec": "24EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122337",
+          "name": "화장지",
+          "spec": "30EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112112",
+          "name": "올리브오일",
+          "spec": "5L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120270",
+          "name": "락스",
+          "spec": "1EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "1000697895",
+          "name": "부탄가스",
+          "spec": "BOX",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120307",
+          "name": "식기세척기 린스",
+          "spec": "1",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120308",
+          "name": "식기세척기 세제",
+          "spec": "1",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122253",
+          "name": "양파후레이크",
+          "spec": "500G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120479",
+          "name": "우동건더기스프",
+          "spec": "250G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120367",
+          "name": "케찹",
+          "spec": "3.3KG",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120005",
+          "name": "케찹(일회용)",
+          "spec": "1000EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120340",
+          "name": "페이퍼핸드타올",
+          "spec": "5000EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120346",
+          "name": "행주",
+          "spec": "3EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC110801",
+          "name": "식용유",
+          "spec": "18L",
+          "estUsage": 0.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "",
+          "name": "양조간장",
+          "spec": "",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120383",
+          "name": "방울토마토",
+          "spec": "1KG",
+          "estUsage": 5.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "A0000001",
+          "name": "티나 딸기",
+          "spec": "3L",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "A0000000",
+          "name": "티나 청포도",
+          "spec": "3L",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "A0000002",
+          "name": "티나 레몬",
+          "spec": "3L",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "101",
+          "name": "우둔",
+          "spec": "PAC",
+          "estUsage": 365.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "",
+          "name": "화유",
+          "spec": "",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122982",
+          "name": "녹차티백",
+          "spec": "100EA",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC314073",
+          "name": "[오차쯔게]양념장어구이",
+          "spec": "1EA",
+          "estUsage": 65,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC314084",
+          "name": "우동면(냉동/사누끼)",
+          "spec": "5EA",
+          "estUsage": 168.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC411372",
+          "name": "블랙샐러드소스",
+          "spec": "1KG",
+          "estUsage": 2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112924",
+          "name": "원형용기",
+          "spec": "50EA",
+          "estUsage": 5.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112925",
+          "name": "원형용기 뚜껑",
+          "spec": "50EA",
+          "estUsage": 5.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        }
+      ]
+    },
+    "prev3m": {
+      "label": "전월 기준 3개월",
+      "range": "26-09-01 ~ 26-11-30",
+      "items": [
+        {
+          "code": "103",
+          "name": "연어",
+          "spec": "PAC",
+          "estUsage": 47.6,
+          "actualOrder": 46.9,
+          "orderCost": 1403207,
+          "cookingRate": 98.59
+        },
+        {
+          "code": "T10007-10",
+          "name": "우둔(세절)",
+          "spec": "1KG",
+          "estUsage": 41.4,
+          "actualOrder": 40,
+          "orderCost": 1300000,
+          "cookingRate": 96.66
+        },
+        {
+          "code": "300",
+          "name": "방어",
+          "spec": "1KG",
+          "estUsage": 8.4,
+          "actualOrder": 4.8,
+          "orderCost": 380000,
+          "cookingRate": 56.77
+        },
+        {
+          "code": "CC314932",
+          "name": "단새우",
+          "spec": "20EA",
+          "estUsage": 16.2,
+          "actualOrder": 20,
+          "orderCost": 140000,
+          "cookingRate": 123.84
+        },
+        {
+          "code": "CC314933",
+          "name": "닭연골",
+          "spec": "1EA",
+          "estUsage": 23,
+          "actualOrder": 25,
+          "orderCost": 104500,
+          "cookingRate": 108.7
+        },
+        {
+          "code": "CC112625",
+          "name": "락교",
+          "spec": "3KG",
+          "estUsage": 2.8,
+          "actualOrder": 8,
+          "orderCost": 95040,
+          "cookingRate": 287.67
+        },
+        {
+          "code": "CC411449",
+          "name": "통연어 소스",
+          "spec": "1KG",
+          "estUsage": 3.4,
+          "actualOrder": 2,
+          "orderCost": 87120,
+          "cookingRate": 58.65
+        },
+        {
+          "code": "CC314934",
+          "name": "깐흰다리새우",
+          "spec": "17EA",
+          "estUsage": 3.8,
+          "actualOrder": 5,
+          "orderCost": 85000,
+          "cookingRate": 130.77
+        },
+        {
+          "code": "CC313072",
+          "name": "김치어묵우동",
+          "spec": "1EA",
+          "estUsage": 10,
+          "actualOrder": 17,
+          "orderCost": 83814,
+          "cookingRate": 170
+        },
+        {
+          "code": "CC313259",
+          "name": "메로구이",
+          "spec": "200G",
+          "estUsage": 8,
+          "actualOrder": 10,
+          "orderCost": 77000,
+          "cookingRate": 125
+        },
+        {
+          "code": "CC313262",
+          "name": "치킨가라아게",
+          "spec": "1KG",
+          "estUsage": 9.8,
+          "actualOrder": 7,
+          "orderCost": 75460,
+          "cookingRate": 71.14
+        },
+        {
+          "code": "CC410892",
+          "name": "명란크림소스",
+          "spec": "1KG",
+          "estUsage": 1.7,
+          "actualOrder": 2,
+          "orderCost": 57000,
+          "cookingRate": 117.65
+        },
+        {
+          "code": "CC112247",
+          "name": "김",
+          "spec": "480EA",
+          "estUsage": 0.6,
+          "actualOrder": 1,
+          "orderCost": 55660,
+          "cookingRate": 156.35
+        },
+        {
+          "code": "CC112077",
+          "name": "육회시즈닝",
+          "spec": "250G",
+          "estUsage": 5.2,
+          "actualOrder": 2,
+          "orderCost": 53900,
+          "cookingRate": 38.81
+        },
+        {
+          "code": "CC411783",
+          "name": "들기름소스",
+          "spec": "1KG",
+          "estUsage": 5.9,
+          "actualOrder": 2,
+          "orderCost": 50820,
+          "cookingRate": 33.9
+        },
+        {
+          "code": "CC313077",
+          "name": "오뎅탕",
+          "spec": "1EA",
+          "estUsage": 6,
+          "actualOrder": 9,
+          "orderCost": 50490,
+          "cookingRate": 150
+        },
+        {
+          "code": "CC313937",
+          "name": "닭껍질튀김2",
+          "spec": "600G",
+          "estUsage": 7.7,
+          "actualOrder": 9,
+          "orderCost": 45738,
+          "cookingRate": 117.39
+        },
+        {
+          "code": "CC313083",
+          "name": "모듬알탕",
+          "spec": "1EA",
+          "estUsage": 12,
+          "actualOrder": 6,
+          "orderCost": 40800,
+          "cookingRate": 50
+        },
+        {
+          "code": "CC313084",
+          "name": "채끝큐브스테이크",
+          "spec": "1KG",
+          "estUsage": 0.6,
+          "actualOrder": 1,
+          "orderCost": 37150,
+          "cookingRate": 166.67
+        },
+        {
+          "code": "CC410898",
+          "name": "육회육장소스",
+          "spec": "1.5KG",
+          "estUsage": 3.3,
+          "actualOrder": 1,
+          "orderCost": 36960,
+          "cookingRate": 30.06
+        },
+        {
+          "code": "CC410897",
+          "name": "육회유자소스",
+          "spec": "1.5KG",
+          "estUsage": 0.9,
+          "actualOrder": 1,
+          "orderCost": 35970,
+          "cookingRate": 107.53
+        },
+        {
+          "code": "CC410895",
+          "name": "육회청소스",
+          "spec": "500G",
+          "estUsage": 2.8,
+          "actualOrder": 2,
+          "orderCost": 35860,
+          "cookingRate": 71.92
+        },
+        {
+          "code": "CC314655",
+          "name": "망고향아이스",
+          "spec": "1EA",
+          "estUsage": 3,
+          "actualOrder": 10,
+          "orderCost": 34002,
+          "cookingRate": 333.33
+        },
+        {
+          "code": "CC313070",
+          "name": "한우모츠나베",
+          "spec": "1EA",
+          "estUsage": 11,
+          "actualOrder": 3,
+          "orderCost": 29040,
+          "cookingRate": 27.27
+        },
+        {
+          "code": "CC112107",
+          "name": "덮밥용기뚜껑(배)",
+          "spec": "50EA",
+          "estUsage": 4.7,
+          "actualOrder": 6,
+          "orderCost": 27621,
+          "cookingRate": 128.76
+        },
+        {
+          "code": "CC411802",
+          "name": "특제막장소스",
+          "spec": "1KG",
+          "estUsage": 1.1,
+          "actualOrder": 1,
+          "orderCost": 24640,
+          "cookingRate": 87.72
+        },
+        {
+          "code": "CC112106",
+          "name": "덮밥용기(배)",
+          "spec": "50EA",
+          "estUsage": 4.7,
+          "actualOrder": 4,
+          "orderCost": 24534,
+          "cookingRate": 85.84
+        },
+        {
+          "code": "CC313127",
+          "name": "자숙칵테일새우살",
+          "spec": "500G",
+          "estUsage": 1.8,
+          "actualOrder": 2,
+          "orderCost": 22506,
+          "cookingRate": 108.7
+        },
+        {
+          "code": "CC110178",
+          "name": "건고추",
+          "spec": "1KG",
+          "estUsage": 0.5,
+          "actualOrder": 1,
+          "orderCost": 18130,
+          "cookingRate": 208.33
+        },
+        {
+          "code": "CC420064",
+          "name": "무순",
+          "spec": "170G",
+          "estUsage": 29.3,
+          "actualOrder": 10,
+          "orderCost": 12700,
+          "cookingRate": 34.08
+        },
+        {
+          "code": "CC313079",
+          "name": "우유소스튀김",
+          "spec": "1KG",
+          "estUsage": 0.7,
+          "actualOrder": 1,
+          "orderCost": 12210,
+          "cookingRate": 142.86
+        },
+        {
+          "code": "CC313453",
+          "name": "새우볼",
+          "spec": "600G",
+          "estUsage": 1,
+          "actualOrder": 1,
+          "orderCost": 11660,
+          "cookingRate": 100
+        },
+        {
+          "code": "CC420979",
+          "name": "표고버섯",
+          "spec": "1KG",
+          "estUsage": 2.4,
+          "actualOrder": 1,
+          "orderCost": 11180,
+          "cookingRate": 42.54
+        },
+        {
+          "code": "CC112177",
+          "name": "미니 사시미간장",
+          "spec": "160EA",
+          "estUsage": 1.2,
+          "actualOrder": 2,
+          "orderCost": 11101,
+          "cookingRate": 162.44
+        },
+        {
+          "code": "CC420948",
+          "name": "갈릭샤워크림소스",
+          "spec": "1KG",
+          "estUsage": 0.6,
+          "actualOrder": 1,
+          "orderCost": 11000,
+          "cookingRate": 166.67
+        },
+        {
+          "code": "CC112623",
+          "name": "스시초",
+          "spec": "1.8L",
+          "estUsage": 0.6,
+          "actualOrder": 2,
+          "orderCost": 11000,
+          "cookingRate": 351.22
+        },
+        {
+          "code": "CC410890",
+          "name": "요거트샐러드소스",
+          "spec": "1KG",
+          "estUsage": 2,
+          "actualOrder": 1,
+          "orderCost": 8844,
+          "cookingRate": 49.88
+        },
+        {
+          "code": "CC112114",
+          "name": "초생강",
+          "spec": "1.3KG",
+          "estUsage": 3.6,
+          "actualOrder": 4,
+          "orderCost": 8448,
+          "cookingRate": 111.76
+        },
+        {
+          "code": "CC112104",
+          "name": "종이튀김용기(배)",
+          "spec": "100EA",
+          "estUsage": 0.7,
+          "actualOrder": 1,
+          "orderCost": 8382,
+          "cookingRate": 140.85
+        },
+        {
+          "code": "CC321737",
+          "name": "냉동자숙풋콩",
+          "spec": "900G",
+          "estUsage": 0,
+          "actualOrder": 2,
+          "orderCost": 7999,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420951",
+          "name": "쑥갓",
+          "spec": "1KG",
+          "estUsage": 1.7,
+          "actualOrder": 1,
+          "orderCost": 7940,
+          "cookingRate": 60.1
+        },
+        {
+          "code": "CC120253",
+          "name": "가쓰오후리가케",
+          "spec": "500G",
+          "estUsage": 3,
+          "actualOrder": 1,
+          "orderCost": 6963,
+          "cookingRate": 33.09
+        },
+        {
+          "code": "CC320053",
+          "name": "유부 슬라이스",
+          "spec": "500G",
+          "estUsage": 2.3,
+          "actualOrder": 1,
+          "orderCost": 6039,
+          "cookingRate": 42.74
+        },
+        {
+          "code": "CC420390",
+          "name": "팽이버섯",
+          "spec": "150G",
+          "estUsage": 5.6,
+          "actualOrder": 4,
+          "orderCost": 1880,
+          "cookingRate": 71.43
+        },
+        {
+          "code": "CC120077",
+          "name": "검정깨",
+          "spec": "1KG",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313081",
+          "name": "냉동게맛살튀김",
+          "spec": "700G",
+          "estUsage": 1.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420618",
+          "name": "계란",
+          "spec": "30EA",
+          "estUsage": 8.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420115",
+          "name": "깻잎",
+          "spec": "20G",
+          "estUsage": 21.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122350",
+          "name": "동모노다시",
+          "spec": "1.8L",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC121439",
+          "name": "된장",
+          "spec": "3KG",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420055",
+          "name": "레몬",
+          "spec": "360G",
+          "estUsage": 4.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120274",
+          "name": "마요네즈",
+          "spec": "3.2KG",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122384",
+          "name": "맛소금",
+          "spec": "1KG",
+          "estUsage": 0.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313082",
+          "name": "냉동멘보샤",
+          "spec": "400G",
+          "estUsage": 1.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC410893",
+          "name": "모찌리도후",
+          "spec": "6EA",
+          "estUsage": 0.7,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC410899",
+          "name": "모찌리도후소스",
+          "spec": "1KG",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420952",
+          "name": "무우",
+          "spec": "1.5KG",
+          "estUsage": 0.9,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122341",
+          "name": "미림",
+          "spec": "1.8L",
+          "estUsage": 0.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120284",
+          "name": "미원",
+          "spec": "1KG",
+          "estUsage": 0.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122023",
+          "name": "배",
+          "spec": "600G",
+          "estUsage": 3.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420955",
+          "name": "버터",
+          "spec": "450G",
+          "estUsage": 0.9,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321648",
+          "name": "날치알블랙",
+          "spec": "800G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC121376",
+          "name": "사시미간장",
+          "spec": "1L",
+          "estUsage": 1.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420950",
+          "name": "모듬새싹채소",
+          "spec": "500G",
+          "estUsage": 2.9,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC121692",
+          "name": "하얀설탕",
+          "spec": "3KG",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420953",
+          "name": "소국화",
+          "spec": "10EA",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC111267",
+          "name": "쌀",
+          "spec": "20KG",
+          "estUsage": 1.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420113",
+          "name": "애플민트",
+          "spec": "10G",
+          "estUsage": 3.9,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420074",
+          "name": "양상추",
+          "spec": "500G",
+          "estUsage": 9.7,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420182",
+          "name": "피양파",
+          "spec": "1KG",
+          "estUsage": 18.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420978",
+          "name": "영양부추",
+          "spec": "200G",
+          "estUsage": 1.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122343",
+          "name": "오뎅다시",
+          "spec": "2.04KG",
+          "estUsage": 1.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "1000699065",
+          "name": "오리엔탈",
+          "spec": "PAC",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313078",
+          "name": "오징어가라아게",
+          "spec": "1KG",
+          "estUsage": 1.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321641",
+          "name": "와사비",
+          "spec": "700G",
+          "estUsage": 2.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122380",
+          "name": "박판지",
+          "spec": "10EA",
+          "estUsage": 7.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122346",
+          "name": "블루레몬시럽",
+          "spec": "1L",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313066",
+          "name": "냉동자숙피바지락",
+          "spec": "500G",
+          "estUsage": 27,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321647",
+          "name": "날치알레드",
+          "spec": "900G",
+          "estUsage": 5.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120156",
+          "name": "적채",
+          "spec": "1KG",
+          "estUsage": 0.9,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112079",
+          "name": "참기름",
+          "spec": "18L",
+          "estUsage": 0.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120288",
+          "name": "참깨",
+          "spec": "1KG",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122379",
+          "name": "참치액",
+          "spec": "2.1KG",
+          "estUsage": 0.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420079",
+          "name": "치커리",
+          "spec": "500G",
+          "estUsage": 1.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122344",
+          "name": "스위트칠리소스",
+          "spec": "2.1KG",
+          "estUsage": 1.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420954",
+          "name": "콩나물",
+          "spec": "1KG",
+          "estUsage": 0.9,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC410889",
+          "name": "타다키소스",
+          "spec": "2KG",
+          "estUsage": 1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112108",
+          "name": "토닉워터",
+          "spec": "1.2L",
+          "estUsage": 5.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120491",
+          "name": "튀긴마늘 슬라이스",
+          "spec": "500G",
+          "estUsage": 0.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC113323",
+          "name": "스파게티면",
+          "spec": "500G",
+          "estUsage": 3.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120163",
+          "name": "파슬리 후레이크",
+          "spec": "70G",
+          "estUsage": 1.7,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420610",
+          "name": "홍고추",
+          "spec": "500G",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC410896",
+          "name": "연어화이트소스",
+          "spec": "1.5KG",
+          "estUsage": 3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "1000623038",
+          "name": "흑임자",
+          "spec": "PAC",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122352",
+          "name": "석류시럽",
+          "spec": "700ML",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122345",
+          "name": "자몽시럽",
+          "spec": "1L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "1000151984",
+          "name": "키위맛시럽",
+          "spec": "EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122362",
+          "name": "소면",
+          "spec": "900G",
+          "estUsage": 0.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC410900",
+          "name": "특제비빔장소스",
+          "spec": "1KG",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122360",
+          "name": "밀가루",
+          "spec": "1KG",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321640",
+          "name": "곶감",
+          "spec": "5EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313099",
+          "name": "하몽슬라이스",
+          "spec": "1EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321643",
+          "name": "눈꽃치즈",
+          "spec": "1KG",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313365",
+          "name": "요거트샤베트",
+          "spec": "180G",
+          "estUsage": 5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122358",
+          "name": "유자시럽",
+          "spec": "1L",
+          "estUsage": 0.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122359",
+          "name": "얼그레이시럽",
+          "spec": "1L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "26",
+          "name": "오케다시나가타야",
+          "spec": "EA",
+          "estUsage": 2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112078",
+          "name": "꿀호두정과",
+          "spec": "1KG",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313071",
+          "name": "겉절이양념",
+          "spec": "1KG",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313067",
+          "name": "겉절이액상소스",
+          "spec": "1KG",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122357",
+          "name": "우동면(냉장/본고장)",
+          "spec": "1EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122363",
+          "name": "초코시럽",
+          "spec": "585G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122365",
+          "name": "레몬시럽",
+          "spec": "1L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122364",
+          "name": "패션후르츠시럽",
+          "spec": "1L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313097",
+          "name": "장어초벌구이",
+          "spec": "125G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC411373",
+          "name": "특제장어소스",
+          "spec": "2KG",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC410891",
+          "name": "매실방울토마토절임",
+          "spec": "1KG",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313555",
+          "name": "딱새우",
+          "spec": "150G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321649",
+          "name": "감태",
+          "spec": "40G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "1000734193",
+          "name": "해동지",
+          "spec": "1200EA",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313074",
+          "name": "한우곱도리탕",
+          "spec": "1EA",
+          "estUsage": 3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313075",
+          "name": "파인애플아이스",
+          "spec": "1EA",
+          "estUsage": 3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313076",
+          "name": "먹태채",
+          "spec": "450G",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313085",
+          "name": "김치전반죽",
+          "spec": "1EA",
+          "estUsage": 12,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313261",
+          "name": "냉동 야채 믹스",
+          "spec": "1KG",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122368",
+          "name": "홀그레인 머스타드",
+          "spec": "820G",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122388",
+          "name": "오징어강정소스",
+          "spec": "2.2KG",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112111",
+          "name": "기오일스프레이",
+          "spec": "147G",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313073",
+          "name": "파닭전",
+          "spec": "2EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313165",
+          "name": "전지베이컨",
+          "spec": "1KG",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321652",
+          "name": "백명란젓",
+          "spec": "500G",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC314159",
+          "name": "사각꼬지",
+          "spec": "20EA",
+          "estUsage": 1.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC321651",
+          "name": "바닐라아이스크림",
+          "spec": "5L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC420982",
+          "name": "쿠킹크림",
+          "spec": "1L",
+          "estUsage": 1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112103",
+          "name": "소스용기(배)",
+          "spec": "2000EA",
+          "estUsage": 0.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112099",
+          "name": "도시락용기(배)",
+          "spec": "75EA",
+          "estUsage": 1.7,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112100",
+          "name": "도시락용기뚜껑(배)",
+          "spec": "75EA",
+          "estUsage": 1.7,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112101",
+          "name": "찬용기(배)",
+          "spec": "100EA",
+          "estUsage": 1.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112102",
+          "name": "찬용기뚜껑(배)",
+          "spec": "100EA",
+          "estUsage": 1.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112105",
+          "name": "일회용숟가락(배)",
+          "spec": "100EA",
+          "estUsage": 4.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112034",
+          "name": "일회용봉투(배)",
+          "spec": "1000EA",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112037",
+          "name": "일회용젓가락(배)",
+          "spec": "3000EA",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112035",
+          "name": "물티슈",
+          "spec": "1000EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112080",
+          "name": "헛개수",
+          "spec": "18EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112036",
+          "name": "칵테일 냅킨",
+          "spec": "10000EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122342",
+          "name": "니트릴장갑L",
+          "spec": "100EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122347",
+          "name": "니트릴장갑M",
+          "spec": "100EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122382",
+          "name": "면장갑",
+          "spec": "10EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122385",
+          "name": "비닐팩",
+          "spec": "300EA",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122383",
+          "name": "위생롤백",
+          "spec": "500EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122381",
+          "name": "위생장갑",
+          "spec": "50EA",
+          "estUsage": 0.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122353",
+          "name": "유니랩",
+          "spec": "1EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122354",
+          "name": "일식용 위생모",
+          "spec": "20EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122349",
+          "name": "주방세제",
+          "spec": "1EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122336",
+          "name": "사이다",
+          "spec": "24EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122348",
+          "name": "코카콜라제로",
+          "spec": "24EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122338",
+          "name": "코카콜라캔",
+          "spec": "24EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122337",
+          "name": "화장지",
+          "spec": "30EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112112",
+          "name": "올리브오일",
+          "spec": "5L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120270",
+          "name": "락스",
+          "spec": "1EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "1000697895",
+          "name": "부탄가스",
+          "spec": "BOX",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120307",
+          "name": "식기세척기 린스",
+          "spec": "1",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120308",
+          "name": "식기세척기 세제",
+          "spec": "1",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120677",
+          "name": "초고추장",
+          "spec": "1KG",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122253",
+          "name": "양파후레이크",
+          "spec": "500G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120479",
+          "name": "우동건더기스프",
+          "spec": "250G",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120367",
+          "name": "케찹",
+          "spec": "3.3KG",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120005",
+          "name": "케찹(일회용)",
+          "spec": "1000EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120340",
+          "name": "페이퍼핸드타올",
+          "spec": "5000EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120346",
+          "name": "행주",
+          "spec": "3EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC110801",
+          "name": "식용유",
+          "spec": "18L",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313202",
+          "name": "미니 와사비",
+          "spec": "200EA",
+          "estUsage": 1.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112245",
+          "name": "김가루",
+          "spec": "1KG",
+          "estUsage": 0.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313258",
+          "name": "물회육수",
+          "spec": "1EA",
+          "estUsage": 5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC313260",
+          "name": "타코야끼",
+          "spec": "1KG",
+          "estUsage": 2.5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112246",
+          "name": "가쓰오부시",
+          "spec": "500G",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "",
+          "name": "양조간장",
+          "spec": "",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC411141",
+          "name": "백김치",
+          "spec": "10KG",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC120383",
+          "name": "방울토마토",
+          "spec": "1KG",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122901",
+          "name": "스위트콘",
+          "spec": "410G",
+          "estUsage": 0.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122902",
+          "name": "블랙 올리브",
+          "spec": "405G",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "A0000001",
+          "name": "티나 딸기",
+          "spec": "3L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "A0000000",
+          "name": "티나 청포도",
+          "spec": "3L",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "A0000002",
+          "name": "티나 레몬",
+          "spec": "3L",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "101",
+          "name": "우둔",
+          "spec": "PAC",
+          "estUsage": 41.4,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC314204",
+          "name": "도삭면",
+          "spec": "1EA",
+          "estUsage": 9,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC411435",
+          "name": "넓적 분모자",
+          "spec": "300G",
+          "estUsage": 2.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC322358",
+          "name": "민찌육",
+          "spec": "450G",
+          "estUsage": 0.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "",
+          "name": "화유",
+          "spec": "",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122982",
+          "name": "녹차티백",
+          "spec": "100EA",
+          "estUsage": 0,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC314158",
+          "name": "소시지",
+          "spec": "1KG",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC411450",
+          "name": "도삭면 소스",
+          "spec": "300G",
+          "estUsage": 6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112927",
+          "name": "탕용기 뚜껑",
+          "spec": "50EA",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112926",
+          "name": "탕용기",
+          "spec": "50EA",
+          "estUsage": 0.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC314073",
+          "name": "[오차쯔게]양념장어구이",
+          "spec": "1EA",
+          "estUsage": 5,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC314084",
+          "name": "우동면(냉동/사누끼)",
+          "spec": "5EA",
+          "estUsage": 24.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC411372",
+          "name": "블랙샐러드소스",
+          "spec": "1KG",
+          "estUsage": 0.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112924",
+          "name": "원형용기",
+          "spec": "50EA",
+          "estUsage": 2.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC112925",
+          "name": "원형용기 뚜껑",
+          "spec": "50EA",
+          "estUsage": 2.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC314654",
+          "name": "수박아이스",
+          "spec": "1EA",
+          "estUsage": 2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122718",
+          "name": "알밥단무지",
+          "spec": "1KG",
+          "estUsage": 0.6,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC122180",
+          "name": "김밥용 김",
+          "spec": "100EA",
+          "estUsage": 0.3,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC314931",
+          "name": "감자프리터",
+          "spec": "240G",
+          "estUsage": 7.7,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC113370",
+          "name": "치즈시즈닝",
+          "spec": "500G",
+          "estUsage": 0.2,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC315003",
+          "name": "차돌사시미",
+          "spec": "200G",
+          "estUsage": 19.1,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        },
+        {
+          "code": "CC113356",
+          "name": "메밀면",
+          "spec": "1KG",
+          "estUsage": 11.8,
+          "actualOrder": 0,
+          "orderCost": 0,
+          "cookingRate": 0
+        }
+      ]
+    }
+  }
+}

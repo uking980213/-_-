@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>원가율 관리 · 재료별 발주 모바일 뷰</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #14181f;
+      --muted: #667085;
+      --line: #e5e9f0;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --warn-bg: #fef2f2;
+      --warn-text: #b91c1c;
+      --mid-bg: #fffbeb;
+      --mid-text: #b45309;
+      --ok-bg: #ecfdf5;
+      --ok-text: #047857;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .wrap {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 14px 14px 40px;
+    }
+
+    .header {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .top-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 6px;
+      gap: 8px;
+    }
+
+    .store-badge {
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    .period-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--line);
+      background: #f8fafc;
+      color: var(--text);
+      border-radius: 12px;
+      padding: 10px 8px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .tab-btn .sub {
+      display: block;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .tab-btn.active .sub {
+      color: #dbeafe;
+    }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: #f8fafc;
+      border-radius: 12px;
+      padding: 10px;
+      font-size: 12px;
+    }
+
+    .summary-item .label {
+      color: var(--muted);
+      display: block;
+    }
+
+    .summary-item .val {
+      font-size: 15px;
+      font-weight: 800;
+      margin-top: 2px;
+      display: block;
+    }
+
+    .controls {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 12px;
+      margin-bottom: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .search-input {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .sort-select {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 13px;
+      background: #fff;
+      color: var(--text);
+    }
+
+    .toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .csv-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--line);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 6px;
+    }
+
+    .csv-btn {
+      border: 1px solid var(--line);
+      background: #f8fafc;
+      color: var(--text);
+      border-radius: 9px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 10px;
+    }
+
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .rank-name {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rank {
+      min-width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      background: #eef2ff;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .item-name {
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    .item-spec {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge.low { background: var(--warn-bg); color: var(--warn-text); }
+    .badge.mid { background: var(--mid-bg); color: var(--mid-text); }
+    .badge.ok  { background: var(--ok-bg);  color: var(--ok-text); }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      background: #f8fafc;
+      border-radius: 12px;
+      padding: 10px;
+    }
+
+    .metric .k {
+      font-size: 11px;
+      color: var(--muted);
+      display: block;
+    }
+
+    .metric .v {
+      font-size: 14px;
+      font-weight: 800;
+      margin-top: 2px;
+      display: block;
+    }
+
+    .metric.cost .v {
+      color: var(--accent);
+    }
+
+    .diff-row {
+      margin-top: 8px;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--muted);
+    }
+
+    .diff-over { color: var(--warn-text); font-weight: 700; }
+    .diff-under { color: var(--ok-text); font-weight: 700; }
+
+    .section-divider {
+      margin: 18px 0 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="top-meta">
+        <span class="store-badge" id="storeName">광주운천역점</span>
+        <span id="updatedAt">기준: -</span>
+      </div>
+      <h1>원가율 관리 · 품목별 발주 현황</h1>
+
+      <div class="period-tabs">
+        <button class="tab-btn" data-period="mtd" onclick="setPeriod('mtd')">
+          1일 ~ 현재
+          <span class="sub" id="mtdRange">-</span>
+        </button>
+        <button class="tab-btn active" data-period="prev3m" onclick="setPeriod('prev3m')">
+          전월 기준 3개월
+          <span class="sub" id="prev3mRange">-</span>
+        </button>
+      </div>
+
+      <div class="summary-strip">
+        <div class="summary-item">
+          <span class="label">기간 총 발주액</span>
+          <span class="val" id="totalCost">-</span>
+        </div>
+        <div class="summary-item">
+          <span class="label">조회 품목 수</span>
+          <span class="val" id="itemCount">-</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <input
+        type="search"
+        id="searchInput"
+        class="search-input"
+        placeholder="품목명 또는 코드 검색 (예: 연어, 무순, 락교, 도삭면)"
+        oninput="render()"
+      />
+      <div class="filter-row">
+        <select id="sortSelect" class="sort-select" onchange="render()">
+          <option value="cost_desc">발주액 높은 순</option>
+          <option value="rate_asc">정량 조리율 낮은 순</option>
+          <option value="actual_desc">실제 발주량 많은 순</option>
+        </select>
+
+        <label class="toggle-label">
+          <input type="checkbox" id="excludeZero" onchange="render()" />
+          발주량 0(0%) 제외
+        </label>
+      </div>
+
+      <div class="csv-box">
+        <span id="dataStatus">./output/data.json 불러오는 중...</span>
+        <div class="btn-group">
+          <button type="button" class="csv-btn" onclick="loadJsonData(true)">새로고침</button>
+          <button type="button" class="csv-btn" onclick="document.getElementById('csvFile').click()">CSV 선택</button>
+        </div>
+        <input type="file" id="csvFile" accept=".csv,text/csv" style="display:none" onchange="handleCsv(event)" />
+      </div>
+    </div>
+
+    <div id="activeList"></div>
+    <div id="zeroSection" style="display:none;">
+      <div class="section-divider">발주량 0 (0%) 품목</div>
+      <div id="zeroList"></div>
+    </div>
+  </div>
+
+  <script>
+    const DATA_URL = "./output/data.json";
+
+    const FALLBACK_DATA = {
+      store: "광주운천역점",
+      updatedAt: "2026-12-14",
+      periods: {
+        mtd: {
+          label: "1일 ~ 현재",
+          range: "26-12-01 ~ 26-12-14",
+          items: [
+            { code: "103", name: "전용 연어", spec: "PAC", estUsage: 47.6, actualOrder: 46.9, orderCost: 1403207, cookingRate: 98.59 },
+            { code: "T10007-10", name: "전용 우둔(세절)", spec: "1KG", estUsage: 41.4, actualOrder: 40, orderCost: 1300000, cookingRate: 96.66 }
+          ]
+        },
+        prev3m: {
+          label: "전월 기준 3개월",
+          range: "26-09-01 ~ 26-11-30",
+          items: [
+            { code: "103", name: "전용 연어", spec: "PAC", estUsage: 351.7, actualOrder: 352.2, orderCost: 11306854, cookingRate: 100.15 },
+            { code: "T10007-10", name: "전용 우둔(세절)", spec: "1KG", estUsage: 365.3, actualOrder: 347.3, orderCost: 11286925, cookingRate: 95.08 },
+            { code: "CC420064", name: "범용 무순", spec: "170G", estUsage: 210.1, actualOrder: 154, orderCost: 195580, cookingRate: 73.29 }
+          ]
+        }
+      }
+    };
+
+    let DATA = structuredClone(FALLBACK_DATA);
+    let currentPeriod = "prev3m";
+
+    function normalizeJsonPayload(raw) {
+      const base = structuredClone(FALLBACK_DATA);
+      if (!raw || typeof raw !== "object") return base;
+
+      base.store = raw.store || base.store;
+      base.updatedAt = raw.updatedAt || base.updatedAt;
+
+      for (const key of ["mtd", "prev3m"]) {
+        const src = raw.periods && raw.periods[key] ? raw.periods[key] : {};
+        base.periods[key].label = src.label || base.periods[key].label;
+        base.periods[key].range = src.range || base.periods[key].range;
+        base.periods[key].items = Array.isArray(src.items)
+          ? src.items.map((item) => ({
+              code: String(item.code ?? ""),
+              name: String(item.name ?? ""),
+              spec: String(item.spec ?? ""),
+              estUsage: toNum(item.estUsage),
+              actualOrder: toNum(item.actualOrder),
+              orderCost: toNum(item.orderCost),
+              cookingRate: toNum(item.cookingRate)
+            }))
+          : [];
+      }
+      return base;
+    }
+
+    async function loadJsonData(isManual = false) {
+      const statusEl = document.getElementById("dataStatus");
+      statusEl.textContent = isManual ? "./output/data.json 다시 불러오는 중..." : "./output/data.json 불러오는 중...";
+
+      try {
+        const res = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+        const json = await res.json();
+        DATA = normalizeJsonPayload(json);
+        statusEl.textContent = `./output/data.json 반영됨 (${DATA.updatedAt})`;
+      } catch (err) {
+        DATA = structuredClone(FALLBACK_DATA);
+        statusEl.textContent = "data.json 미감지 · 기본 예시 표시 중 (로컬 서버 실행 권장)";
+      }
+
+      render();
+    }
+
+    function setPeriod(period) {
+      currentPeriod = period;
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.period === period);
+      });
+      render();
+    }
+
+    function toNum(v) {
+      if (v === null || v === undefined) return 0;
+      const cleaned = String(v).replace(/[,%\s원]/g, "").trim();
+      const n = parseFloat(cleaned);
+      return Number.isNaN(n) ? 0 : n;
+    }
+
+    function fmtNum(n) {
+      return Number(n).toLocaleString("ko-KR", { maximumFractionDigits: 2 });
+    }
+
+    function fmtWon(n) {
+      return Number(n).toLocaleString("ko-KR") + "원";
+    }
+
+    function rateBadge(rate) {
+      if (rate < 75) return `<span class="badge low">조리율 ${rate}%</span>`;
+      if (rate <= 115) return `<span class="badge ok">조리율 ${rate}%</span>`;
+      return `<span class="badge mid">조리율 ${rate}%</span>`;
+    }
+
+    function diffText(item) {
+      const diff = Number((item.actualOrder - item.estUsage).toFixed(2));
+      if (Math.abs(diff) < 0.01) return `<span>실제 vs 추정 차이: 0</span>`;
+      if (diff > 0) return `<span class="diff-over">실제 발주가 추정보다 +${fmtNum(diff)} 많음</span>`;
+      return `<span class="diff-under">실제 발주가 추정보다 ${fmtNum(diff)} 적음</span>`;
+    }
+
+    function renderCard(item, rank) {
+      return `
+        <div class="card">
+          <div class="card-head">
+            <div class="rank-name">
+              <span class="rank">${rank}</span>
+              <div>
+                <div class="item-name">${item.name}</div>
+                <div class="item-spec">${item.code} · 규격 ${item.spec}</div>
+              </div>
+            </div>
+            ${rateBadge(item.cookingRate)}
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <span class="k">추정 사용량</span>
+              <span class="v">${fmtNum(item.estUsage)}</span>
+            </div>
+            <div class="metric">
+              <span class="k">실제 발주량</span>
+              <span class="v">${fmtNum(item.actualOrder)}</span>
+            </div>
+            <div class="metric cost">
+              <span class="k">발주액</span>
+              <span class="v">${fmtWon(item.orderCost)}</span>
+            </div>
+          </div>
+          <div class="diff-row">
+            ${diffText(item)}
+          </div>
+        </div>
+      `;
+    }
+
+    function parseCsvLine(line) {
+      const result = [];
+      let cur = "";
+      let inQuotes = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') {
+          inQuotes = !inQuotes;
+        } else if (ch === "," && !inQuotes) {
+          result.push(cur.trim());
+          cur = "";
+        } else {
+          cur += ch;
+        }
+      }
+      result.push(cur.trim());
+      return result;
+    }
+
+    function handleCsv(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const text = e.target.result.replace(/^\uFEFF/, "");
+        const lines = text.split(/\r?\n/).filter((l) => l.trim().length > 0);
+        if (lines.length < 2) return;
+
+        const headers = parseCsvLine(lines[0]);
+        const idx = (name) => headers.findIndex((h) => h.replace(/\s+/g, "").includes(name));
+
+        const cCode = idx("품목코드");
+        const cName = idx("품목명");
+        const cSpec = idx("규격");
+        const cEst = idx("추정사용량");
+        const cAct = idx("실제발주량");
+        const cCost = idx("발주액");
+        const cRate = idx("정량조리율");
+
+        const parsed = [];
+        for (let i = 1; i < lines.length; i++) {
+          const cols = parseCsvLine(lines[i]);
+          const name = cName >= 0 ? cols[cName] : "";
+          if (!name) continue;
+          parsed.push({
+            code: cCode >= 0 ? cols[cCode] : "",
+            name,
+            spec: cSpec >= 0 ? cols[cSpec] : "",
+            estUsage: cEst >= 0 ? toNum(cols[cEst]) : 0,
+            actualOrder: cAct >= 0 ? toNum(cols[cAct]) : 0,
+            orderCost: cCost >= 0 ? toNum(cols[cCost]) : 0,
+            cookingRate: cRate >= 0 ? toNum(cols[cRate]) : 0
+          });
+        }
+
+        if (parsed.length > 0) {
+          DATA.periods[currentPeriod].items = parsed;
+          document.getElementById("dataStatus").textContent = `CSV 반영됨: ${file.name} (${parsed.length}개)`;
+          render();
+        }
+      };
+      reader.readAsText(file, "UTF-8");
+    }
+
+    function render() {
+      document.getElementById("storeName").textContent = DATA.store;
+      document.getElementById("updatedAt").textContent = `기준: ${DATA.updatedAt}`;
+      document.getElementById("mtdRange").textContent = DATA.periods.mtd.range;
+      document.getElementById("prev3mRange").textContent = DATA.periods.prev3m.range;
+
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const sortBy = document.getElementById("sortSelect").value;
+      const excludeZero = document.getElementById("excludeZero").checked;
+
+      const rawItems = (DATA.periods[currentPeriod]?.items || []).filter((item) => {
+        if (!q) return true;
+        return item.name.toLowerCase().includes(q) || String(item.code).toLowerCase().includes(q);
+      });
+
+      const zeroItems = rawItems.filter((i) => Number(i.actualOrder) === 0);
+      let activeItems = excludeZero ? rawItems.filter((i) => Number(i.actualOrder) > 0) : [...rawItems];
+
+      activeItems.sort((a, b) => {
+        if (sortBy === "cost_desc") return b.orderCost - a.orderCost;
+        if (sortBy === "rate_asc") return a.cookingRate - b.cookingRate;
+        if (sortBy === "actual_desc") return b.actualOrder - a.actualOrder;
+        return 0;
+      });
+
+      const totalCost = activeItems.reduce((sum, i) => sum + Number(i.orderCost || 0), 0);
+      document.getElementById("totalCost").textContent = fmtWon(totalCost);
+      document.getElementById("itemCount").textContent = `${activeItems.length}개`;
+
+      document.getElementById("activeList").innerHTML =
+        activeItems.length > 0
+          ? activeItems.map((item, idx) => renderCard(item, idx + 1)).join("")
+          : `<div class="card">조건에 맞는 품목이 없습니다.</div>`;
+
+      const zeroSection = document.getElementById("zeroSection");
+      if (!excludeZero && zeroItems.length > 0) {
+        zeroSection.style.display = "block";
+        document.getElementById("zeroList").innerHTML = zeroItems.map((item, idx) => renderCard(item, idx + 1)).join("");
+      } else {
+        zeroSection.style.display = "none";
+      }
+    }
+
+    loadJsonData(false);
+  </script>
+</body>
+</html>
